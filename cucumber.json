@@ -1,0 +1,31 @@
+{
+  "default": {
+    "paths": ["src/test/features/login.feature"],
+    "require": [
+             "src/test/steps/login.steps.js"
+             
+               
+               
+              ],
+    "requireModule": ["ts-node/register"],
+
+    "format": [
+               "progress-bar",
+               "json:test-results/cucumber-report.json",
+               "html:cucumber-report.html",
+               "allure-cucumberjs/reporter"             
+               ],
+       
+      
+      
+
+      "formatOptions": {
+      "allure": {
+      "resultsDir": "allure-results"
+      }
+    },
+    "publishQuiet": true,
+    "timeout": 20000
+     
+  }
+}

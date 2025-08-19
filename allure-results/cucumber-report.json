@@ -1,0 +1,50 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "newtours-login-validation;valid-login",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Valid Login",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I navigate to login page",
+            "match": {
+              "location": "file:\\E:\\Testing_Tutorials\\Plywright_BDD_JS\\src\\test\\steps\\newtour_login.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6363159499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I put username \"mercury\" and password \"mercury\"",
+            "match": {
+              "location": "file:\\E:\\Testing_Tutorials\\Plywright_BDD_JS\\src\\test\\steps\\newtour_login.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2354600199
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "newtours-login-validation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "NewTours Login Validation",
+    "tags": [],
+    "uri": "src\\test\\features\\newtour_login.feature"
+  }
+]

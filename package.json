@@ -1,0 +1,36 @@
+{
+  "name": "plywright_bdd_js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --import src/steps/*.js",
+    "report:html": "node report.js",
+    "convert:allure": "node convert-to-allure.js",
+    "report:allure": "npm run convert:allure && allure generate reports/allure-results --clean -o reports/allure-report",
+    "open:allure": "allure open reports/allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.1.0",
+    "@cucumber/messages": "^28.1.0",
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.1.0",
+    "allure-commandline": "^2.34.1",
+    "allure-cucumberjs": "^3.3.3",
+    "allure-playwright": "^2.15.1",
+    "cucumber-html-reporter": "^6.0.0",
+    "multiple-cucumber-html-reporter": "^3.9.3",
+    "node-ts": "^8.0.6",
+    "playwright": "^1.54.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "xlsx": "^0.18.5"
+  }
+}

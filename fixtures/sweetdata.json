@@ -1,0 +1,17 @@
+{
+  "billingDetails": {
+    "fullName": "Alice Smith",
+    "email": "alice.smith@example.com",
+    "addressLine1": "221B Baker Street",
+    "addressLine2": "Flat 2",
+    "city": "London",
+    "postcode": "NW1 6XE",
+    "county": "United Kingdom"
+  },
+  "paymentDetails": {
+    "cardholderName": "Alice Smith",
+    "cardNumber": "4242424242424242",
+    "expiryYear": "2027",
+    "cvv": "123"
+  }
+}
